@@ -1,0 +1,79 @@
+{
+  "type": "pinterest-image-board",
+  "version": 1,
+  "title": "Maps",
+  "createdAt": "2026-12-20T17:02:38.217Z",
+  "columns": 3,
+  "cards": [
+    {
+      "id": "379e13b9bba2666beb7306f5",
+      "column": 0,
+      "kind": "local",
+      "title": "RDT_20230324_130611785573227783018913",
+      "file": "Cloudboard assets/Inspirations/Maps/RDT_20230324_130611785573227783018913.jpg"
+    },
+    {
+      "id": "fda0e7faecaa8f4f857a3558",
+      "column": 1,
+      "kind": "local",
+      "title": "RDT_20221218_1205497666916019891651598",
+      "file": "Cloudboard assets/Inspirations/Maps/RDT_20221218_1205497666916019891651598.jpg"
+    },
+    {
+      "id": "f407d1a5420934486ffa6b50",
+      "column": 1,
+      "kind": "local",
+      "title": "RDT_20230324_1304193270065037174308437",
+      "file": "Cloudboard assets/Inspirations/Maps/RDT_20230324_1304193270065037174308437.jpg"
+    },
+    {
+      "id": "a59b776a1aa1b53984ab4027",
+      "column": 1,
+      "kind": "local",
+      "title": "c8a9c8d8772cfb4cfc4f8d092a379f73",
+      "file": "Cloudboard assets/Inspirations/Maps/c8a9c8d8772cfb4cfc4f8d092a379f73.png"
+    },
+    {
+      "id": "6700679e87e8e679affc9832",
+      "column": 1,
+      "kind": "local",
+      "title": "Western-Items-01",
+      "file": "Cloudboard assets/Inspirations/Maps/Western-Items-01.png"
+    },
+    {
+      "id": "c20ca42c48f124a340b33555",
+      "column": 2,
+      "kind": "local",
+      "title": "RDT_20230324_1302492876259006326357673",
+      "file": "Cloudboard assets/Inspirations/Maps/RDT_20230324_1302492876259006326357673.jpg"
+    },
+    {
+      "id": "96485665bcd207eca6ffbe90",
+      "column": 2,
+      "kind": "local",
+      "title": "map inspiration",
+      "file": "Cloudboard assets/Inspirations/Maps/map inspiration.jpg"
+    },
+    {
+      "id": "2629144ffa0cd751f4b07461",
+      "column": 2,
+      "kind": "local",
+      "title": "ecaaf0985d02ffdfac32e9800c62232b",
+      "file": "Cloudboard assets/Inspirations/Maps/ecaaf0985d02ffdfac32e9800c62232b.jpg"
+    },
+    {
+      "id": "389d1e062fb8c6435c55f45a",
+      "column": 0,
+      "kind": "local",
+      "title": "2294e10c67012c01708e65aed33b4fb8",
+      "file": "Cloudboard assets/Inspirations/Maps/2294e10c67012c01708e65aed33b4fb8.jpg"
+    },
+    {
+      "id": "a293d35f10d7eb8ee2f1a633",
+      "column": 0,
+      "kind": "local",
+      "title": "f73a049f30c6bf14aecdd81bbd2d85d6",
+      "file": "Cloudboard assets/Inspirations/Maps/f73a049f30c6bf14aecdd81bbd2d85d6.jpg"
+    }
+  ]
+}
