@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "name": "Rogue",
+    "imagePath": "atlas-vtt/assets/Rogue_1797779723353_mxtgh5.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "id": "token-starter-rogue",
+    "createdAt": 1797779723358,
+    "modifiedAt": 1797779723358,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Rogue_1797779723353_mxtgh5-4f177d43.webp"
+  }
+}

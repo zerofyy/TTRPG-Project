@@ -1,0 +1,14 @@
+{
+  "diceColour": "dark",
+  "diceFont": "medieval",
+  "fogEdge": {
+    "style": "crackle"
+  },
+  "onboarding": {
+    "completed": {
+      "welcome": true,
+      "dashboard": true,
+      "assets": true
+    }
+  }
+}

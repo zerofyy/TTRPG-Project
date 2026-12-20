@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "name": "Assassin",
+    "imagePath": "atlas-vtt/assets/Assassin_1797779723407_60bvtr.webp",
+    "collection": "Default",
+    "tags": [
+      "Class"
+    ],
+    "showRing": true,
+    "type": "token",
+    "id": "token-starter-assassin",
+    "createdAt": 1797779723410,
+    "modifiedAt": 1797779723410,
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Assassin_1797779723407_60bvtr-33d3e085.webp"
+  }
+}
