@@ -1,0 +1,3 @@
+Time does *not* need to be tracked because everything that time causes (hunger, exhaustion, depletion of resources, pressure, and so on) already happens naturally through Conditions, tests, and Respite Actions.
+
+To add to these natural occurrences, and strengthen this abstract representation of time, there should be rules about traveling. Specifically, gaining Conditions, having to pass tests, and spend resources while going from point A to point B on the world map. Perhaps this could happen once for every space passed on the map and even depend on the travel methods (by foot, mounted, on the road, through a forest, and so on).

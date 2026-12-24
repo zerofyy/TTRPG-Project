@@ -1,0 +1,3 @@
+The inventory of each character is purposefully limited to only 6 slots by default. It can be expanded up to 9 slots with a backpack, which occupies 1 slot but unlocks 4 more. There are no encumbrance rules - you can hold as many items as you can fit in your inventory. Characters may use carriages or wagons to carry more items, but this would mostly serve for transport as dragging an entire wagon through a collapsing world would prove difficult and dangerous.
+
+A single inventory slot can hold up to 6 small items from one category or 1 large item. There also need to be rules for losing items when a character's inventory gets damaged (burnt, robbed, trapped, ripped open, and so on).

@@ -3,6 +3,10 @@
 
 ---
 
+### Update 24.12.2026
+- Split the previous content additions to `Inspirations` into separate documents.
+- Added new content to `Inspirations`.
+
 ### Update 23.12.2026
 - Added new content to `Inspirations`.
 
