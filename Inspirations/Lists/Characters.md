@@ -12,3 +12,5 @@ This document lists ideas and inspirations for non-player characters.
 - Warriors that fell in love in battle
 - A murderer carving statues for each of his victims
 - Diallos from Elden Ring
+- Darkest Dungeon character lore
+- A woman celebrated as a mother of all children, rumored to have saved lots of children in a prior war. In reality, she's a maiden of war, putting children to sleep so they don't suffer any longer.

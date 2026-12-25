@@ -7,3 +7,5 @@ This document lists ideas and inspirations for creatures.
 - A beast that hides in darkness
 - [Sekiro - Elden Genichiro](https://www.youtube.com/watch?v=e-o7KaPv_ls)
 - Shadow of the Colossus
+- Nightreign - Dreglord & Balancers
+- Adventure Time - The Lich
